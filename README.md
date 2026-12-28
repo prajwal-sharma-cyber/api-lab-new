@@ -12,7 +12,7 @@ Think of it as a tiny, beginner-friendly alternative to heavyweight API tools: e
 
 Watch a 42-second demo: sending a real `GET https://dummyjson.com/products/1` request, reading the 200 OK response, the security-headers check, and history.
 
-**[▶️ Watch the demo video](demo/api-lab-new-demo.mp4)**
+**[▶️ Watch the demo video](demo/index.html)** — opens a playable demo page in your browser (also works offline after cloning: open `demo/index.html`).
 
 ---
 
