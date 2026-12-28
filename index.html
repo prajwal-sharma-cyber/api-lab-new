@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API Lab New — simple API tester</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🧪 API Lab New</h1><p>A simple, free API tester that runs in your browser. No install, no sign-up.</p></header>
+<main>
+<section class="card">
+  <div class="row">
+    <select id="method"><option>GET</option><option>POST</option><option>PUT</option><option>PATCH</option><option>DELETE</option></select>
+    <input id="url" value="https://dummyjson.com/products/1" aria-label="URL">
+    <button id="send">Send ▶</button>
+  </div>
+  <label>Headers <small>(one per line, e.g. <code>Authorization: Bearer …</code>)</small></label>
+  <textarea id="headers" rows="3" placeholder="Accept: application/json"></textarea>
+  <label>JSON body <small>(for POST / PUT / PATCH)</small></label>
+  <textarea id="body" rows="5" placeholder='{"title": "hello"}'></textarea>
+  <div class="row wrap">
+    <span>Samples:</span><span id="samples"></span>
+  </div>
+  <div class="row wrap">
+    <button id="exportBtn">⬇ Export collection</button>
+    <label class="fileBtn">⬆ Import collection <input type="file" id="importFile" accept=".json" hidden></label>
+    <button id="clearHistory">Clear history</button>
+  </div>
+</section>
+<section class="card">
+  <h2>Response <span id="meta"></span></h2>
+  <pre id="response">Press Send to make your first request.</pre>
+  <h3>🛡 Security headers quick check</h3>
+  <div id="secCheck"><p>Send a request and this panel checks the response for common security headers.</p></div>
+</section>
+<section class="card"><h2>History</h2><ul id="history"></ul></section>
+</main>
+<footer><p>Requests go directly from your browser to the API. History is saved only on this device (localStorage). Never paste real passwords/tokens into a shared computer.</p></footer>
+<script src="src/core.js"></script><script src="app.js"></script>
+</body></html>
