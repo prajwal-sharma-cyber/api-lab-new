@@ -1,0 +1,1 @@
+{"app":"api-lab-new","name":"Starter samples","requests":[{"bodyText":"","headersText":"","method":"GET","name":"Get one product","url":"https://dummyjson.com/products/1"},{"bodyText":"{\n  \"title\": \"Hello\",\n  \"userId\": 1\n}","headersText":"","method":"POST","name":"Create post","url":"https://dummyjson.com/posts/add"}],"version":1}
