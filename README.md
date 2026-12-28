@@ -8,6 +8,14 @@ Think of it as a tiny, beginner-friendly alternative to heavyweight API tools: e
 
 ---
 
+## 🎬 Demo video
+
+Watch a 42-second demo: sending a real `GET https://dummyjson.com/products/1` request, reading the 200 OK response, the security-headers check, and history.
+
+**[▶️ Watch the demo video](demo/api-lab-new-demo.mp4)**
+
+---
+
 ## 👩‍🎓 Who is this for?
 
 - **Students** learning what an API is and wanting to *see* a real request/response.
